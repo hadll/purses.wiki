@@ -7,4 +7,6 @@ to convert from ascii to character use chr
 ```py
 onKey(key):
     chr(key) #converts from ascii code to character
+
+screen.input.keyboard.subscribe(onKey)
 ```
